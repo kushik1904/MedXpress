@@ -1,0 +1,8 @@
+{
+  "name": "copy of MediXpress",
+  "description": "A cutting-edge telemedicine platform featuring secure video consultations, AI-powered health assistance, and comprehensive health analytics.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
